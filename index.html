@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HAMZA GAMING | بورتفوليو غيمر</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&family=Oxanium:wght@400;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Splash Screen -->
+    <div id="splash-screen">
+        <div class="splash-content">
+            <div class="logo">HAMZA<span> GAMING</span></div>
+            <p>جاهز لتجربة عالم الألعاب؟</p>
+            <button id="start-btn" class="btn primary">ابدأ التجربة</button>
+        </div>
+    </div>
+
+    <div class="bg-animated">
+        <video autoplay muted loop id="bg-video">
+            <source src="background.mp4" type="video/mp4">
+        </video>
+        <div class="video-overlay"></div>
+        <canvas id="particles-canvas"></canvas>
+        <div class="shape"></div>
+        <div class="shape"></div>
+        <div class="shape"></div>
+    </div>
+    <div class="cursor-glow"></div>
+    
+    <!-- Music Player -->
+    <div class="music-player">
+        <div class="music-info">
+            <span class="music-status">OFF</span>
+            <div class="visualizer">
+                <span></span><span></span><span></span><span></span>
+            </div>
+        </div>
+        <button id="music-toggle" title="Play/Pause Music">
+            <i class="fas fa-music"></i>
+        </button>
+        <audio id="bg-music" loop autoplay>
+            <source src="music.mp3" type="audio/mpeg">
+            <!-- يمكنك وضع رابط خارجي هنا إذا لم يكن لديك ملف محلي -->
+        </audio>
+    </div>
+    
+    <header>
+        <nav class="container">
+            <div class="logo">HAMZA<span> GAMING</span></div>
+            
+            <!-- Hamburger Menu for Mobile -->
+            <div class="menu-toggle" id="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="#home">الرئيسية</a></li>
+                <li><a href="#about">عني</a></li>
+                <li><a href="#stats">إحصائيات</a></li>
+                <li><a href="#setup">العتاد</a></li>
+                <li><a href="#contact">اتصل بي</a></li>
+            </ul>
+            <div class="social-icons">
+                <a href="#" title="Kick" class="kick"><i class="fas fa-bolt"></i></a>
+                <a href="#" title="YouTube"><i class="fab fa-youtube"></i></a>
+                <a href="#" title="TikTok"><i class="fab fa-tiktok"></i></a>
+                <a href="#" title="Twitch"><i class="fab fa-twitch"></i></a>
+                <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" title="Discord"><i class="fab fa-discord"></i></a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero container">
+            <div class="hero-content">
+                <span class="tag">محترف ألعاب الفيديو</span>
+                <h1>Welcome I am <span class="glitch" data-text="Hamza">Hamza</span></h1>
+                <p>مرحباً بكم في عالمي الخاص بالألعاب والبث المباشر. أنا غيمر وصانع محتوى أسعى دائماً لتقديم أفضل تجربة لعب.</p>
+                <div class="hero-btns">
+                    <a href="#contact" class="btn primary">تواصل معي</a>
+                    <a href="#setup" class="btn secondary">شاهد معداتي</a>
+                </div>
+                <div class="subscribe-buttons">
+                    <a href="https://kick.com/hamza-lem17" class="sub-btn kick"><i class="fas fa-bolt"></i> Kick</a>
+                    <a href="#" class="sub-btn youtube"><i class="fab fa-youtube"></i> YouTube</a>
+                    <a href="https://www.tiktok.com/@hamzagmaing17?is_from_webapp=1&sender_device=pc" class="sub-btn tiktok"><i class="fab fa-tiktok"></i> TikTok</a>
+                    <a href="#" class="sub-btn twitch"><i class="fab fa-twitch"></i> Twitch</a>
+                    <a href="https://www.instagram.com/?hl=ar" class="sub-btn instagram"><i class="fab fa-instagram"></i> Instagram</a>
+                    <a href="https://discord.gg/8NZNueuDxa" class="sub-btn discord"><i class="fab fa-discord"></i> Discord</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="glow-circle"></div>
+                <!-- يمكنك تغيير الصورة بوضع ملف صورتك في نفس المجلد وتسميته hero.JPG -->
+                <img src="hero.JPG" alt="Gaming Setup">
+            </div>
+        </section>
+
+        <section id="stats" class="stats-section">
+            <div class="container grid-stats">
+                <div class="stat-card tiktok-stat">
+                    <i class="fab fa-tiktok"></i>
+                    <h3 class="counter" data-target="2986">0</h3>
+                    <p>متابع تيك توك</p>
+                </div>
+                <div class="stat-card">
+                    <i class="fas fa-trophy"></i>
+                    <h3 class="counter" data-target="15">0</h3>
+                    <p>متابع كيك</p>
+                </div>
+                <div class="stat-card">
+                    <i class="fas fa-users"></i>
+                    <h3 class="counter" data-target="0000">0</h3>
+                    <p>متابع يوتيوب</p>
+                </div>
+                <div class="stat-card">
+                    <i class="fas fa-gamepad"></i>
+                    <h3 class="counter" data-target="25">0</h3>
+                    <p>لعبة مفضلة</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about-gamer container">
+            <div class="section-title">
+                <h2>من أنا؟</h2>
+                <div class="line"></div>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>بدأت رحلتي في عالم الألعاب منذ الصغر، والآن أشارك شغفي مع آلاف المتابعين حول العالم. أركز على ألعاب التصويب (FPS) والاستراتيجية.</p>
+                    <ul class="gamer-traits">
+                        <li><i class="fas fa-check-circle"></i> ردة فعل سريعة</li>
+                        <li><i class="fas fa-check-circle"></i> روح رياضية</li>
+                        <li><i class="fas fa-check-circle"></i> تفاعل مستمر</li>
+                    </ul>
+                </div>
+                <div class="games-slider">
+                    <div class="game-item">PUBG Mobile</div>
+                    <div class="game-item">GTA RP</div>
+                    <div class="game-item">Call of Duty</div>
+                    <div class="game-item">simulator games </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="setup" class="setup-section container">
+            <div class="section-title">
+                <h2>معداتي الخاصة</h2>
+                <div class="line"></div>
+            </div>
+            <div class="setup-grid">
+                <div class="setup-item">
+                    <i class="fas fa-desktop"></i>
+                    <h3>PC Setup</h3>
+                    <p>RX 580 | RYZEN 5600 | 16GB RAM</p>
+                </div>
+                <div class="setup-item">
+                    <i class="fas fa-keyboard"></i>
+                    <h3>Keyboard</h3>
+                    <p>SteelSeries </p>
+                </div>
+                <div class="setup-item">
+                    <i class="fas fa-mouse"></i>
+                    <h3>Mouse</h3>
+                    <p>Logitech </p>
+                </div>
+                <div class="setup-item">
+                    <i class="fas fa-headphones"></i>
+                    <h3>Headset</h3>
+                    <p>HyperX </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-gamer container">
+            <div class="contact-box">
+                <h2>جاهز للتعاون؟</h2>
+                <p>سواء كنت ترغب في اللعب معاً أو للتعاون التجاري، أنا متاح دائماً.</p>
+                <form id="gamer-form">
+                    <div class="form-group">
+                        <input type="text" placeholder="اسمك" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="بريدك الإلكتروني" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="رسالتك" rows="5"></textarea>
+                    </div>
+                    <button type="submit" class="btn primary">إرسال الرسالة</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="logo">HAMZA<span> GAMING</span></div>
+            <p>جميع الحقوق محفوظة &copy; 2024 - MADE BY DIMITRI</p>
+            <div class="social-icons">
+                <a href="#" title="Kick" class="kick"><i class="fas fa-bolt"></i></a>
+                <a href="#" title="YouTube"><i class="fab fa-youtube"></i></a>
+                <a href="#" title="TikTok"><i class="fab fa-tiktok"></i></a>
+                <a href="#" title="Twitch"><i class="fab fa-twitch"></i></a>
+                <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" title="Discord"><i class="fab fa-discord"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
